@@ -2,6 +2,8 @@
 
 This project includes a special `create-scripts` command to scaffold new Gutenberg blocks into your theme directory. It uses templates defined in `scripts/twig-block-template` and uses Twig instead of PHP for rendering.
 
+It doesn't include any scss files as this project uses TailwindCSS and injects styles globally on the admin and the frontend.
+
 ## Usage
 
 You can run the `create-scripts` command using either **npm** or **composer**, depending on your preference.
@@ -10,6 +12,7 @@ You can run the `create-scripts` command using either **npm** or **composer**, d
 
 ```bash
 npm run create-scripts
+```
 
 ### Using composer
 
@@ -29,3 +32,5 @@ When you run the `create-scripts` command, it will:
 ## Customizing the Scaffold Template
 
 The scaffold uses a template located at `scripts/twig-block-template`.
+
+This folder contains the Twig template, edit.js and index.js files that serve as the starting point for new blocks. You can modify this template to adjust the structure and default content of the blocks you create.
